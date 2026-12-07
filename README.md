@@ -8,6 +8,7 @@
 
 - [打开学习网站首页](https://kct2895519029-cell.github.io/python-learning-notes/)
 - [打开 AI 应用开发学习专区](https://kct2895519029-cell.github.io/python-learning-notes/ai/)（目前为待补充的课程目录）
+- [打开芯片测试学习专区](https://kct2895519029-cell.github.io/python-learning-notes/%E8%8A%AF%E7%89%87%E6%B5%8B%E8%AF%95/)
 - [打开 Python 四大容器交互式方法图鉴](https://kct2895519029-cell.github.io/python-learning-notes/tools/containers.html)
 - [查看网站部署状态（GitHub Actions）](https://github.com/kct2895519029-cell/python-learning-notes/actions)
 
@@ -24,6 +25,7 @@ scripts/new_note.py                创建一篇新 Markdown 学习笔记
 docs/index.md                      网站首页
 docs/python/                     Python 知识笔记
 docs/ai/                         AI 应用开发知识笔记（待扩展）
+docs/芯片测试/                   芯片测试知识笔记
 docs/journal/                    学习日志与复盘
 docs/tools/containers.html       自动生成的交互式方法图鉴
 mkdocs.yml                       网站主题与配置
@@ -46,7 +48,7 @@ python -m mkdocs serve
 
 ## 新增知识
 
-网页导航自动发现 `docs/` 中新增的 Markdown 页面。只需新建 `docs/python/<slug>.md` 或 `docs/ai/<slug>.md`，添加正文并提交 GitHub。
+网页导航自动发现 `docs/` 中新增的 Markdown 页面。只需新建 `docs/python/<slug>.md` 、`docs/ai/<slug>.md` 或 `docs/芯片测试/<slug>.md`，添加正文并提交 GitHub。
 
 命令生成示例：
 

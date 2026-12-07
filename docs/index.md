@@ -8,6 +8,7 @@
   <a class="kb-card" href="tools/containers.html"><strong>交互式 · 四大容器方法图鉴</strong><small>36 个方法 · 点击查看代码、参数、复杂度与变化图解</small></a>
   <a class="kb-card" href="python/"><strong>Python 基础知识</strong><small>容器、变量与引用、异常、文件、数据处理</small></a>
   <a class="kb-card" href="ai/"><strong>AI 应用开发</strong><small>LLM API、Prompt、JSON、RAG、Agent</small></a>
+  <a class="kb-card" href="%E8%8A%AF%E7%89%87%E6%B5%8B%E8%AF%95/"><strong>芯片测试</strong><small>电路分析、参数测量、RC/RL 瞬态、负载开关与浪涌</small></a>
   <a class="kb-card" href="journal/"><strong>学习记录与问题复盘</strong><small>学习日期、练习结果、错误与解决办法</small></a>
 </div>
 
@@ -16,6 +17,7 @@
 - [Python 四大容器交互式方法图鉴](tools/containers.html)：列表、字典、元组和集合，**36 个方法**，带代码示例、运行结果、操作图解及常见陷阱。
 - [Python 容器基础概念](python/concepts.md)：可迭代对象、键、视图、可哈希、浅拷贝等术语。
 - [高频容易出错的容器操作](python/pitfalls.md)：错误前提、修正方法、可运行最小例子。
+- [芯片测试](芯片测试/index.md)：电路分析与参数测量、电容电感及瞬态响应、负载开关专题。
 - [学习记录](journal/index.md)：区分“整理过资料”与“已经亲自运行并掌握”。
 
 ## 新增知识如何进入网站
